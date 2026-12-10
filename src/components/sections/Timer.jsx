@@ -4,7 +4,7 @@ import styled, { keyframes } from "styled-components";
 import { Section, PageTitle } from "./PageElements";
 
 const FULL_DURATION_MS = 24 * 60 * 60 * 1000;
-const DEFAULT_START_MS = new Date("2026-12-10T22:45:00+05:30").getTime();
+const DEFAULT_START_MS = new Date("2026-12-11T08:30:00+05:30").getTime();
 const DEFAULT_END_MS = DEFAULT_START_MS + FULL_DURATION_MS;
 
 const pad2 = (n) => String(n).padStart(2, "0");
@@ -458,9 +458,9 @@ export default function Timer() {
               ? "Mission Complete · Liftoff"
               : isRunning
                 ? "Countdown Active"
-                : "Starts at 22:45 IST"}
+                : "Starts at 8:30 AM IST"}
           </StatusPill>
-          <ScheduleLabel>Starts 10 Dec · 22:45 IST</ScheduleLabel>
+          <ScheduleLabel>Starts 11 Dec · 8:30 AM IST</ScheduleLabel>
         </StatusRow>
 
         <AnimatePresence mode="wait">
