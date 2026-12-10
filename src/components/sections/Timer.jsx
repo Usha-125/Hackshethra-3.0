@@ -221,49 +221,6 @@ const ProgressFill = styled.div`
   transition: width 0.08s linear;
 `;
 
-const Controls = styled.div`
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: clamp(22px, 3vw, 34px);
-`;
-
-const ControlButton = styled.button`
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  min-height: 44px;
-  padding: 10px 22px;
-  border-radius: 6px;
-  border: 1px solid
-    ${({ $primary, theme }) =>
-      $primary ? theme.primary : "rgba(85, 217, 244, 0.3)"};
-  background: ${({ $primary, theme }) =>
-    $primary
-      ? theme.primary
-      : "linear-gradient(120deg, rgba(17, 47, 66, 0.55), rgba(11, 24, 44, 0.85))"};
-  color: ${({ theme }) => theme.text_primary};
-  font-size: 14px;
-  font-weight: 600;
-  cursor: pointer;
-  transition:
-    transform 0.18s ease,
-    border-color 0.18s ease,
-    background 0.18s ease,
-    box-shadow 0.18s ease;
-  &:hover {
-    transform: translateY(-2px);
-    border-color: ${({ theme }) => theme.accent};
-    box-shadow: 0 10px 24px rgba(23, 92, 230, 0.24);
-  }
-  svg {
-    font-size: 19px;
-  }
-`;
-
 /* --- Rocket Finale Stage --- */
 
 const FinaleOverlay = styled(motion.div)`
